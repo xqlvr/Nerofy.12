@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'id.gua.afgan'
+    compileSdk 34
+    defaultConfig { applicationId 'id.gua.afgan'; minSdk 26; targetSdk 34; versionCode 18; versionName '0.12' }
+}
+dependencies {
+    def media3 = '1.4.1'
+    implementation "androidx.media3:media3-exoplayer:$media3"
+    implementation "androidx.media3:media3-session:$media3"
+    implementation "androidx.media3:media3-common:$media3"
+    implementation 'androidx.annotation:annotation:1.8.2'
+    implementation 'androidx.annotation:annotation-experimental:1.4.1'
+}
